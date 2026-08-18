@@ -13,6 +13,13 @@ Traditional web scrapers break the moment a website updates its layout, changes 
 * **Bright Data Proxy Infrastructure** (Anti-blocking & robust data gathering)
 * **Custom AI Healer Engine** (Automated layout error-recovery)
 
+## 🚀 Production Workflow
+This project utilizes the **Bright Data CLI** for reliable, scalable data collection.
+- **Authentication:** Authenticated via `bdata login --device` for secure cloud environment access.
+- **Scraper Infrastructure:** Created using AI-powered `bdata scraper create`.
+- **Execution:** Automated execution via `run_scraper.sh` using the official Collector ID.
+- **Self-Healing:** Built to support `bdata scraper heal` to handle future website structural changes.
+
 ## ⚡ How to Run
 1. Clone the repository:
    ```bash
